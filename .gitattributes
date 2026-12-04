@@ -1,0 +1,2 @@
+# Normalize line endings: everything is committed with LF, including on Windows checkouts.
+* text=auto eol=lf
